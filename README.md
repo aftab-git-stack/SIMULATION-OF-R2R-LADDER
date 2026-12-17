@@ -168,7 +168,7 @@ As the digital input increases from 0000 to 1111, the magnitude of the analog ou
 
 The output follows a staircase waveform when the digital inputs are applied sequentially.
 
-<img width="1918" height="1001" alt="image" src="https://github.com/user-attachments/assets/b0202f94-e72e-4214-aeae-6033896add8d" />
+<img width="951" height="1026" alt="image" src="https://github.com/user-attachments/assets/2d0f944d-6ca4-4964-9d81-753fbfd68df3" />
 
 ## 12. APPLICATIONS
 
